@@ -2,31 +2,71 @@
 <html lang="pt-BR">
 
 <head>
+
+    <!-- Biblioteca de ícones oficiais de linguagens e tecnologias -->
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+    <!-- ========================================
+         01. CONFIGURAÇÕES DO DOCUMENTO
+         Define idioma, codificação e visualização.
+    ========================================= -->
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Portfólio de Cristina Rocha. Estudante de Ciência da Computação, apresentando projetos, tecnologias e experiências em desenvolvimento e tecnologia.">
 
     <title>Cristina Rocha | Meu Espaço na Tecnologia</title>
 
+    <!-- ========================================
+         02. FOLHA DE ESTILOS
+         Carrega os estilos visuais do portfólio.
+    ========================================= -->
+
     <link rel="stylesheet" href="css/style.css">
+
 </head>
 
 <body>
 
-    <!-- CABEÇALHO -->
+    <!-- ========================================
+         03. CABEÇALHO
+         Identificação principal do portfólio.
+    ========================================= -->
+
     <header>
+
         <p>CRISTINA.ROCHA</p>
+
         <span>PORTFÓLIO PESSOAL</span>
+
     </header>
+
+    <!-- ========================================
+         04. CONTEÚDO PRINCIPAL
+         Agrupa todas as seções do portfólio.
+    ========================================= -->
 
     <main>
 
-        <!-- APRESENTAÇÃO -->
+        <!-- ========================================
+             05. APRESENTAÇÃO
+             Foto, nome e identificação acadêmica.
+        ========================================= -->
+
         <section class="apresentacao">
 
+            <!-- Foto de perfil -->
             <div class="foto">
-                <img src="assets/foto-perfil.jpeg" alt="Foto de Cristina Rocha">
+
+                <img src="assets/foto-perfil.jpeg" alt="Foto de perfil de Cristina Rocha">
+
             </div>
 
+            <!-- Informações de apresentação -->
             <div class="conteudo">
 
                 <h1>Olá, eu sou a Cristina!</h1>
@@ -43,7 +83,11 @@
         </section>
 
 
-        <!-- SOBRE MIM -->
+        <!-- ========================================
+             06. SOBRE MIM
+             Apresentação pessoal e objetivos profissionais.
+        ========================================= -->
+
         <section class="sobre">
 
             <h2>Sobre mim</h2>
@@ -67,64 +111,124 @@
 
         </section>
 
+        <!-- ========================================
+             07. TECNOLOGIAS
+             Apresenta tecnologias estudadas e links
+             para projetos relacionados.
+        ========================================= -->
 
-        <!-- TECNOLOGIAS -->
         <section class="tecnologias">
 
             <h2>O que estou aprendendo</h2>
 
             <p>
-                Clique em uma tecnologia para conhecer
-                um projeto relacionado.
+                Clique em uma tecnologia para conhecer um projeto relacionado.
             </p>
 
             <div class="lista-tecnologias">
 
-                <a href="#projeto-monitor-rede">
-                    Python
+                <a href="#projeto-monitor-rede" title="Python">
+                    <i class="devicon-python-plain colored"></i>
+                    <span>Python</span>
                 </a>
 
-                <a href="#projeto-cartao-digital">
-                    HTML
+                <a href="#projeto-cartao-digital" title="HTML5">
+                    <i class="devicon-html5-plain colored"></i>
+                    <span>HTML</span>
                 </a>
 
-                <a href="#projeto-cartao-digital">
-                    CSS
+                <a href="#projeto-cartao-digital" title="CSS3">
+                    <i class="devicon-css3-plain colored"></i>
+                    <span>CSS</span>
                 </a>
 
-                <a href="#projeto-arquitetura">
-                    JavaScript
+                <a href="#projeto-arquitetura" title="JavaScript">
+                    <i class="devicon-javascript-plain colored"></i>
+                    <span>JavaScript</span>
                 </a>
 
-                <span>
-                    SQL
+                <a href="#projeto-relatorios-de-vendas" title="Pandas">
+                    <i class="devicon-pandas-plain colored"></i>
+                    <span>Pandas</span>
+                </a>
+
+                <span title="SQL">
+                    <i class="devicon-mysql-plain colored"></i>
+                    <span>SQL</span>
                 </span>
 
-                <a href="https://github.com/crisrocha24" target="_blank" rel="noopener noreferrer">
-                    Git e GitHub
+                <a href="https://github.com/crisrocha24" target="_blank" rel="noopener noreferrer" title="Git e GitHub">
+
+                    <i class="devicon-git-plain colored"></i>
+                    <span>Git e GitHub</span>
+
                 </a>
 
             </div>
 
         </section>
 
+        <!-- ========================================
+             08. PROJETOS
+             Apresenta projetos pessoais, externos
+             e contribuições para código aberto.
+        ========================================= -->
 
-        <!-- PROJETOS -->
-        <section class="projetos">
+        <section class="projetos" id="projetos">
 
             <h2>Meus projetos</h2>
 
             <p>
-                Projetos desenvolvidos durante meus estudos
-                e experiências práticas.
+                Projetos desenvolvidos durante meus estudos,
+                experiências práticas e contribuições.
             </p>
 
+            <!-- ========================================
+                 08.1. FILTROS DE PROJETOS
+                 Os botões serão controlados pelo JavaScript.
+            ========================================= -->
 
-            <!-- PROJETO 1: MONITOR DE REDE -->
-            <div class="projeto" id="projeto-monitor-rede">
+            <div class="filtros-projetos" aria-label="Filtrar projetos">
+
+                <button type="button" class="filtro-btn ativo" data-filter="todos" aria-pressed="true">
+                    Todos
+                </button>
+
+                <button type="button" class="filtro-btn" data-filter="pessoal" aria-pressed="false">
+                    Pessoais
+                </button>
+
+                <button type="button" class="filtro-btn" data-filter="academico" aria-pressed="false">
+                    Acadêmicos
+                </button>
+
+                <button type="button" class="filtro-btn" data-filter="pixels" aria-pressed="false">
+                    Pixels
+                </button>
+
+                <button type="button" class="filtro-btn" data-filter="open-source" aria-pressed="false">
+                    Open Source
+                </button>
+
+                <button type="button" class="filtro-btn" data-filter="externo" aria-pressed="false">
+                    Externos
+                </button>
+
+            </div>
+
+            <!-- ========================================
+                 08.2. PROJETO: MONITOR DE REDE
+                 Projeto pessoal desenvolvido em Python.
+            ========================================= -->
+
+            <article class="projeto" id="projeto-monitor-rede" data-category="pessoal">
 
                 <span class="categoria">
-                    Python
+                    PYTHON
+                </span>
+
+                <span class="status-projeto status-publicado">
+                    Publicado
                 </span>
 
                 <h3>Monitor de Rede</h3>
@@ -135,43 +239,67 @@
                     o tempo de resposta em um arquivo CSV.
                 </p>
 
-                <a href="https://github.com/crisrocha24/-monitor-rede-python" target="_blank" rel="noopener noreferrer">
+                <div class="links">
 
-                    Ver projeto no GitHub →
+                    <a href="https://github.com/crisrocha24/-monitor-rede-python" target="_blank"
+                        rel="noopener noreferrer">
+                        Ver código no GitHub
+                    </a>
 
-                </a>
+                </div>
 
-            </div>
+            </article>
 
+            <!-- ========================================
+                 08.3. PROJETO: CARTÃO DIGITAL
+                 Portfólio pessoal desenvolvido para a web.
+            ========================================= -->
 
-            <!-- PROJETO 2: CARTÃO DIGITAL -->
-            <div class="projeto" id="projeto-cartao-digital">
+            <article class="projeto" id="projeto-cartao-digital" data-category="pessoal">
 
                 <span class="categoria">
-                    HTML • CSS
+                    HTML • CSS • JAVASCRIPT
+                </span>
+
+                <span class="status-projeto status-publicado">
+                    Publicado
                 </span>
 
                 <h3>Cartão Digital</h3>
 
                 <p>
-                    Página pessoal desenvolvida com HTML e CSS
-                    para apresentar meu perfil, tecnologias,
-                    projetos e formas de contato.
+                    Página pessoal desenvolvida para apresentar
+                    meu perfil, tecnologias, projetos e formas
+                    de contato em um ambiente digital.
                 </p>
 
-                <a href="https://github.com/crisrocha24/cartao-digital" target="_blank" rel="noopener noreferrer">
+                <div class="links">
 
-                    Ver projeto no GitHub →
+                    <a href="https://crisrocha24.github.io/cartao-digital/" target="_blank" rel="noopener noreferrer">
+                        Ver site ao vivo
+                    </a>
 
-                </a>
+                    <a href="https://github.com/crisrocha24/cartao-digital" target="_blank" rel="noopener noreferrer">
+                        Ver código no GitHub
+                    </a>
 
-            </div>
+                </div>
 
-            <!-- PROJETO 3 -->
-            <div class="projeto" id="Aquitetura">
+            </article>
+
+            <!-- ========================================
+                 08.4. PROJETO: ARQUITETURA
+                 Desenvolvimento de site para cliente externo.
+            ========================================= -->
+
+            <article class="projeto" id="projeto-arquitetura" data-category="externo">
 
                 <span class="categoria">
                     HTML • CSS • JAVASCRIPT
+                </span>
+
+                <span class="status-projeto status-publicado">
+                    Projeto desenvolvido
                 </span>
 
                 <h3>Kelly Coelho | Arquitetura</h3>
@@ -188,125 +316,264 @@
                     solicitação de orçamento e canais de contato.
                 </p>
 
-                <a href="https://github.com/crisrocha24/Arquitetura-" target="_blank" rel="noopener noreferrer">
-                    Ver projeto no GitHub
-                </a>
+                <div class="links">
 
-            </div>
-            <!-- PROJETO 4 -->
-            <div class="projeto" id="Relatorios de Vendas">
+                    <a href="https://github.com/crisrocha24/Arquitetura-" target="_blank" rel="noopener noreferrer">
+                        Ver código no GitHub
+                    </a>
 
+                </div>
+
+            </article>
+
+            <!-- ========================================
+                 08.5. PROJETO: RELATÓRIOS DE VENDAS
+                 Automação de análise e relatórios com Python.
+            ========================================= -->
+
+            <article class="projeto" id="projeto-relatorios-de-vendas" data-category="pessoal">
 
                 <span class="categoria">
-                    PYTHON • CSS • PANDAS • OPENPYXL • EXCEL
+                    PYTHON • PANDAS • OPENPYXL • EXCEL
+                </span>
+
+                <span class="status-projeto status-publicado">
+                    Publicado
                 </span>
 
                 <h3>Automatizador de Relatórios de Vendas</h3>
 
                 <p>
-                    Aplicação desenvolvida em Python para automatizar a análise
-                    de vendas a partir de arquivos CSV e gerar relatórios
-                    organizados em Excel, com indicadores e rankings.
+                    Aplicação desenvolvida em Python para automatizar
+                    a análise de vendas a partir de arquivos CSV e gerar
+                    relatórios organizados em Excel, com indicadores
+                    e rankings.
                 </p>
 
-                <a href="https://github.com/crisrocha24/automatizador-relatorios" target="_blank"
-                    rel="noopener noreferrer">
-                    Ver projeto no GitHub
+                <div class="links">
+
+                    <a href="https://github.com/crisrocha24/automatizador-relatorios" target="_blank"
+                        rel="noopener noreferrer">
+                        Ver código no GitHub
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- ========================================
+                 08.6. PROJETO: LUNA AI
+                 Assistente pessoal de aprendizagem em desenvolvimento.
+            ========================================= -->
+
+            <article class="projeto" id="projeto-luna-ai" data-category="pessoal">
+
+                <span class="categoria">
+                    PYTHON • IA • AUTOMAÇÃO • VOZ
+                </span>
+
+                <span class="status-projeto status-desenvolvimento">
+                    Em desenvolvimento
+                </span>
+
+                <h3>Luna AI</h3>
+
+                <p>
+                    Assistente pessoal desenvolvido em Python,
+                    com foco no aprendizado de inglês por meio
+                    de interação, consulta de vocabulário,
+                    tradução e recursos de voz.
+                </p>
+
+                <div class="links">
+
+                    <a href="https://github.com/crisrocha24/luna-ia" target="_blank" rel="noopener noreferrer">
+                        Acompanhar no GitHub
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- ========================================
+                 08.7. CONTRIBUIÇÃO: HEMA
+                 Participação em projeto Open Source.
+            ========================================= -->
+
+            <article class="projeto" id="projeto-hema" data-category="open-source">
+
+                <span class="categoria">
+                    OPEN SOURCE • DOCUMENTAÇÃO
+                </span>
+
+                <span class="status-projeto status-revisao">
+                    Aguardando revisão
+                </span>
+
+                <h3>HEMA | Community Blood Donor Network</h3>
+
+                <p>
+                    Contribuições para a documentação do projeto,
+                    incluindo melhorias nas instruções e referências
+                    de utilização para desenvolvedores.
+                </p>
+
+                <div class="links">
+
+                    <a href="https://github.com/TheVicky1/Hema" target="_blank" rel="noopener noreferrer">
+                        Ver repositório
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- ========================================
+                 08.8. CONTRIBUIÇÃO: OPENTRAVELER
+                 Pull Request de documentação enviado.
+            ========================================= -->
+
+            <article class="projeto" id="projeto-opentraveler" data-category="open-source">
+
+                <span class="categoria">
+                    OPEN SOURCE • DOCUMENTAÇÃO • GITHUB
+                </span>
+
+                <span class="status-projeto status-revisao">
+                    Pull Request em análise
+                </span>
+
+                <h3>OpenTraveler</h3>
+
+                <p>
+                    Contribuição para a documentação do projeto,
+                    com instruções de configuração do modo mock
+                    e orientações para utilização no Windows.
+                </p>
+
+                <div class="links">
+
+                    <a href="https://github.com/jeranaias/opentraveler/pull/19" target="_blank"
+                        rel="noopener noreferrer">
+                        Ver Pull Request #19
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- Mensagem exibida quando nenhum projeto corresponde ao filtro -->
+            <p class="mensagem-vazia" hidden>
+                Nenhum projeto encontrado nesta categoria.
+            </p>
+
+        </section>
+
+        <!-- ========================================
+             09. CURRÍCULO
+             Disponibiliza visualização e download.
+        ========================================= -->
+
+        <!-- Seção de documentos profissionais: currículo e carta de apresentação -->
+        <section class="curriculo">
+
+            <h2>Meus documentos</h2>
+
+            <p>
+                Conheça minha trajetória profissional, formação acadêmica
+                e apresentação para oportunidades na área de tecnologia.
+            </p>
+
+            <div class="links">
+
+                <!-- Opções para visualizar e baixar o currículo -->
+                <a href="assets/curriculo-cristina-rocha.pdf" target="_blank" rel="noopener noreferrer">
+                    Visualizar currículo
                 </a>
+
+                <a href="assets/curriculo-cristina-rocha.pdf" download>
+                    Baixar currículo
+                </a>
+
+                <!-- Opções para visualizar e baixar a carta de apresentação -->
+                <a href="assets/Carta_Apresentacao_Sheila_Cristina_Rocha.pdf" target="_blank" rel="noopener noreferrer">
+                    Visualizar carta de apresentação
+                </a>
+
+                <a href="assets/Carta_Apresentacao_Sheila_Cristina_Rocha.pdf" download>
+                    Baixar carta de apresentação
+                </a>
+
             </div>
 
-            <!-- CURRÍCULO -->
-            <section class="curriculo">
+        </section>
 
-                <h2>Meu currículo</h2>
+        <!-- ========================================
+             10. CONTATO
+             Reúne os canais de comunicação profissional.
+        ========================================= -->
+
+        <section class="contato">
+
+            <h2>Vamos conversar?</h2>
+
+            <p>
+                Estou aberta a oportunidades de aprendizado,
+                projetos e novos desafios na tecnologia.
+            </p>
+
+            <!-- Links para redes e canais de contato -->
+            <div class="links">
+
+                <a href="https://github.com/crisrocha24" target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/in/cristinarocha-dev" target="_blank" rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+
+                <a href="mailto:christinarocha24@gmail.com">
+                    Enviar e-mail
+                </a>
+
+                <a href="https://wa.me/5585999203459" target="_blank" rel="noopener noreferrer">
+                    WhatsApp
+                </a>
+
+            </div>
+
+            <!-- ========================================
+                 10.1. QR CODE DO WHATSAPP
+                 Permite iniciar uma conversa pelo celular.
+            ========================================= -->
+
+            <div class="qr-container">
+
+                <h3>Escaneie e fale comigo!</h3>
 
                 <p>
-                    Conheça minha trajetória profissional,
-                    formação acadêmica e conhecimentos.
+                    Aponte a câmera do celular para o QR Code
+                    e inicie uma conversa pelo WhatsApp.
                 </p>
 
-                <div class="links">
+                <div id="qrcode"></div>
 
-                    <a href="assets/curriculo-cristina-rocha.pdf" target="_blank" rel="noopener noreferrer">
+                <span>
+                    Contato profissional • Cristina Rocha
+                </span>
 
-                        Visualizar currículo
+            </div>
 
-                    </a>
-
-                    <a href="assets/curriculo-cristina-rocha.pdf" download>
-
-                        Baixar currículo
-
-                    </a>
-
-                </div>
-
-            </section>
-
-
-            <!-- CONTATO -->
-            <section class="contato">
-
-                <h2>Vamos conversar?</h2>
-
-                <p>
-                    Estou aberta a oportunidades de aprendizado,
-                    projetos e novos desafios na tecnologia.
-                </p>
-
-                <div class="links">
-
-                    <a href="https://github.com/crisrocha24" target="_blank" rel="noopener noreferrer">
-
-                        GitHub
-
-                    </a>
-
-                    <a href="https://www.linkedin.com/in/cristinarocha-dev" target="_blank" rel="noopener noreferrer">
-
-                        LinkedIn
-
-                    </a>
-
-                    <a href="mailto:christinarocha24@gmail.com">
-
-                        Enviar e-mail
-
-                    </a>
-
-                    <a href="https://wa.me/5585999203459" target="_blank" rel="noopener noreferrer">
-
-                        WhatsApp
-
-                    </a>
-
-                </div>
-
-
-                <!-- QR CODE DO WHATSAPP -->
-                <div class="qr-container">
-
-                    <h3>Escaneie e fale comigo!</h3>
-
-                    <p>
-                        Aponte a câmera do celular para o QR Code
-                        e inicie uma conversa pelo WhatsApp.
-                    </p>
-
-                    <div id="qrcode"></div>
-
-                    <span>
-                        Contato profissional • Cristina Rocha
-                    </span>
-
-                </div>
-
-            </section>
+        </section>
 
     </main>
 
+    <!-- ========================================
+         11. RODAPÉ
+         Identificação de autoria do portfólio.
+    ========================================= -->
 
-    <!-- RODAPÉ -->
     <footer>
 
         <p>
@@ -315,11 +582,16 @@
 
     </footer>
 
+    <!-- ========================================
+         12. BIBLIOTECAS E SCRIPTS
+         Carrega a biblioteca do QR Code e
+         as funcionalidades próprias do portfólio.
+    ========================================= -->
 
-    <!-- BIBLIOTECA DO QR CODE -->
+    <!-- Biblioteca externa para geração do QR Code -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 
-    <!-- SEU JAVASCRIPT -->
+    <!-- JavaScript principal do portfólio -->
     <script src="js/script.js"></script>
 
 </body>
