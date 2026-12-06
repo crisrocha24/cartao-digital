@@ -21,9 +21,8 @@ body {
     background-color: #1b241e;
     color: #dce8d5;
     font-family: "Consolas", "Courier New", monospace;
-    line-height: 1.7;
+    line-height: 1.6;
 }
-
 
 /* ========================================
    02. CABEÇALHO
@@ -36,7 +35,7 @@ header {
     justify-content: space-between;
     align-items: center;
 
-    padding: 25px 8%;
+    padding: 17px 8%;
 
     background-color: #202b23;
     border-bottom: 1px solid #3f5540;
@@ -45,7 +44,7 @@ header {
 /* Nome ou identificação do portfólio */
 header p {
     color: #a5c98c;
-    font-size: 20px;
+    font-size: 18px;
     font-weight: bold;
     letter-spacing: 2px;
 }
@@ -53,10 +52,9 @@ header p {
 /* Descrição complementar do cabeçalho */
 header span {
     color: #8b9b87;
-    font-size: 13px;
-    letter-spacing: 2px;
+    font-size: 12px;
+    letter-spacing: 1.5px;
 }
-
 
 /* ========================================
    03. CONTEÚDO PRINCIPAL
@@ -65,11 +63,10 @@ header span {
 ======================================== */
 
 main {
-    width: 84%;
-    max-width: 1100px;
-    margin: 40px auto;
+    width: 86%;
+    max-width: 1050px;
+    margin: 28px auto;
 }
-
 
 /* ========================================
    04. CONTAINERS DAS SEÇÕES
@@ -82,33 +79,32 @@ section {
     background-color: #263329;
 
     border: 1px solid #3f5540;
-    border-radius: 12px;
+    border-radius: 10px;
 
-    padding: 35px;
+    padding: 27px;
 
-    margin-bottom: 30px;
+    margin-bottom: 20px;
 
-    box-shadow: 0 5px 15px #00000015;
+    box-shadow: 0 4px 12px #00000015;
 }
 
 /* Títulos principais das seções */
 section>h2 {
     color: #b4d49b;
-    font-size: 25px;
+    font-size: 22px;
 
-    margin-bottom: 20px;
+    margin-bottom: 14px;
 
-    border-left: 4px solid #6b895b;
-    padding-left: 15px;
+    border-left: 3px solid #6b895b;
+    padding-left: 12px;
 }
 
 /* Textos introdutórios das seções */
 section>p {
     color: #c0cdb9;
-    font-size: 16px;
-    margin-bottom: 20px;
+    font-size: 14px;
+    margin-bottom: 14px;
 }
-
 
 /* ========================================
    05. APRESENTAÇÃO
@@ -120,15 +116,15 @@ section>p {
 .apresentacao {
     display: flex;
     align-items: center;
-    gap: 40px;
+    gap: 28px;
 
-    padding: 40px;
+    padding: 30px;
 }
 
 /* Formatação da foto de perfil */
 .foto img {
-    width: 180px;
-    height: 180px;
+    width: 150px;
+    height: 150px;
 
     object-fit: cover;
 
@@ -139,24 +135,23 @@ section>p {
 /* Título principal da apresentação */
 .conteudo h1 {
     color: #b4d49b;
-    font-size: 36px;
-    margin-bottom: 10px;
+    font-size: 31px;
+    margin-bottom: 7px;
 }
 
 /* Identificação acadêmica ou profissional */
 .conteudo h2 {
     color: #dce8d5;
-    font-size: 21px;
+    font-size: 18px;
     font-weight: normal;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
 }
 
 /* Frase de apresentação */
 .descricao {
     color: #a2b19c;
-    font-size: 17px;
+    font-size: 15px;
 }
-
 
 /* ========================================
    06. SOBRE MIM
@@ -167,11 +162,10 @@ section>p {
 /* Formatação do texto sobre mim */
 .sobre p {
     color: #c0cdb9;
-    line-height: 2;
+    line-height: 1.8;
     text-align: justify;
+    font-size: 14px;
 }
-
-
 
 /* ========================================
    07. TECNOLOGIAS
@@ -183,27 +177,27 @@ section>p {
 .lista-tecnologias {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 8px;
 
-    margin-top: 25px;
+    margin-top: 17px;
 }
 
-/* Estilo dos cartões de tecnologia */
+/* Estilo compacto dos cartões de tecnologia */
 .lista-tecnologias>a,
 .lista-tecnologias>span {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 12px;
+    gap: 8px;
 
-    padding: 16px 22px;
+    padding: 9px 13px;
 
     background-color: #354536;
     border: 1px solid #5d7050;
-    border-radius: 8px;
+    border-radius: 7px;
 
     color: #dce8d5;
-    font-size: 17px;
+    font-size: 14px;
 
     text-decoration: none;
     transition: all 0.3s ease;
@@ -224,7 +218,7 @@ section>p {
 
 /* Tamanho e alinhamento dos logotipos */
 .lista-tecnologias i {
-    font-size: 27px;
+    font-size: 21px;
     line-height: 1;
 }
 
@@ -239,31 +233,14 @@ section>p {
     border-color: #a5c98c;
     color: #ffffff;
 
-    transform: translateY(-3px);
-    box-shadow: 0 5px 15px #00000030;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px #00000030;
 }
 
 /* Tecnologias sem projeto vinculado */
 .lista-tecnologias>span {
     opacity: 0.75;
     cursor: default;
-}
-
-/* Ajuste para telas menores */
-@media (max-width: 600px) {
-    .lista-tecnologias {
-        gap: 9px;
-    }
-
-    .lista-tecnologias>a,
-    .lista-tecnologias>span {
-        padding: 12px 15px;
-        font-size: 15px;
-    }
-
-    .lista-tecnologias i {
-        font-size: 23px;
-    }
 }
 
 /* ========================================
@@ -277,11 +254,11 @@ section>p {
     background-color: #1f2a22;
 
     border: 1px solid #3f5540;
-    border-radius: 10px;
+    border-radius: 9px;
 
-    padding: 25px;
+    padding: 19px;
 
-    margin-top: 20px;
+    margin-top: 15px;
 
     transition: all 0.3s ease;
 }
@@ -290,16 +267,16 @@ section>p {
 .projeto:hover {
     border-color: #8eae75;
 
-    transform: translateY(-3px);
+    transform: translateY(-2px);
 
-    box-shadow: 0 8px 20px #00000025;
+    box-shadow: 0 6px 15px #00000025;
 }
 
 /* Identificação das tecnologias do projeto */
 .categoria {
     display: inline-block;
 
-    padding: 5px 12px;
+    padding: 4px 9px;
 
     background-color: #354536;
 
@@ -307,23 +284,24 @@ section>p {
     border-radius: 20px;
 
     color: #a5c98c;
-    font-size: 13px;
+    font-size: 11px;
 
-    margin-bottom: 15px;
+    margin-bottom: 10px;
 }
 
 /* Título de cada projeto */
 .projeto h3 {
     color: #b4d49b;
-    font-size: 22px;
+    font-size: 19px;
 
-    margin-bottom: 15px;
+    margin-bottom: 9px;
 }
 
 /* Descrição de cada projeto */
 .projeto p {
     color: #c0cdb9;
-    margin-bottom: 20px;
+    font-size: 14px;
+    margin-bottom: 13px;
 }
 
 /* Links de acesso aos projetos */
@@ -332,6 +310,7 @@ section>p {
 
     color: #a5c98c;
     font-weight: bold;
+    font-size: 13px;
 
     text-decoration: none;
 
@@ -348,7 +327,7 @@ section>p {
 .projeto:target {
     border-color: #a5c98c;
 
-    box-shadow: 0 0 20px #8eae7540;
+    box-shadow: 0 0 16px #8eae7540;
 
     animation: destaque 1.5s ease;
 }
@@ -364,7 +343,6 @@ section>p {
     }
 }
 
-
 /* ========================================
    09. FILTROS DE PROJETOS
    Prepara os botões de navegação para
@@ -376,23 +354,23 @@ section>p {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 12px;
+    gap: 8px;
 
-    margin: 25px 0;
+    margin: 18px 0;
 }
 
 /* Estilo padrão dos botões de filtro */
 .filtro-btn {
-    padding: 10px 18px;
+    padding: 8px 14px;
 
     background-color: #354536;
 
     border: 1px solid #5d7050;
-    border-radius: 8px;
+    border-radius: 7px;
 
     color: #dce8d5;
     font-family: inherit;
-    font-size: 14px;
+    font-size: 13px;
 
     cursor: pointer;
 
@@ -417,7 +395,6 @@ section>p {
     display: none;
 }
 
-
 /* ========================================
    10. STATUS DOS PROJETOS
    Identifica a situação atual de cada
@@ -428,14 +405,14 @@ section>p {
 .status-projeto {
     display: inline-block;
 
-    padding: 4px 10px;
+    padding: 3px 8px;
 
     border-radius: 20px;
 
-    font-size: 12px;
+    font-size: 11px;
     font-weight: bold;
 
-    margin-bottom: 12px;
+    margin-bottom: 9px;
 }
 
 /* Projeto publicado */
@@ -459,7 +436,6 @@ section>p {
     border: 1px solid #536d8b;
 }
 
-
 /* ========================================
    11. CURRÍCULO
    Organiza a apresentação e os links
@@ -469,14 +445,13 @@ section>p {
 /* Alinhamento da seção de currículo */
 .curriculo {
     text-align: center;
-    margin-top: 40px;
+    margin-top: 25px;
 }
 
 /* Alinhamento do título do currículo */
 .curriculo>h2 {
     text-align: left;
 }
-
 
 /* ========================================
    12. LINKS E BOTÕES
@@ -489,23 +464,24 @@ section>p {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 15px;
+    gap: 10px;
 
-    margin-top: 25px;
+    margin-top: 17px;
 }
 
 /* Estilo padrão dos botões */
 .links a {
     display: inline-block;
 
-    padding: 12px 24px;
+    padding: 9px 17px;
 
     background-color: #354536;
 
     border: 1px solid #5d7050;
-    border-radius: 8px;
+    border-radius: 7px;
 
     color: #dce8d5;
+    font-size: 13px;
 
     text-decoration: none;
 
@@ -518,7 +494,7 @@ section>p {
 
     border-color: #a5c98c;
 
-    transform: translateY(-3px);
+    transform: translateY(-2px);
 }
 
 
@@ -538,7 +514,6 @@ section>p {
     text-align: left;
 }
 
-
 /* ========================================
    14. QR CODE
    Organiza a área de geração e exibição
@@ -547,27 +522,28 @@ section>p {
 
 /* Container principal do QR Code */
 .qr-container {
-    margin-top: 40px;
-    padding: 30px;
+    margin-top: 22px;
+    padding: 20px;
 
     background-color: #1f2a22;
 
     border: 1px solid #3f5540;
-    border-radius: 10px;
+    border-radius: 9px;
 }
 
 /* Título da área do QR Code */
 .qr-container h3 {
     color: #b4d49b;
-    font-size: 21px;
+    font-size: 18px;
 
-    margin-bottom: 10px;
+    margin-bottom: 7px;
 }
 
 /* Descrição do QR Code */
 .qr-container p {
     color: #a2b19c;
-    margin-bottom: 20px;
+    font-size: 13px;
+    margin-bottom: 12px;
 }
 
 /* Centraliza o código gerado */
@@ -576,17 +552,27 @@ section>p {
     justify-content: center;
     align-items: center;
 
-    margin: 25px auto;
+    margin: 15px auto;
+
+    max-width: 100%;
 }
 
-/* Fundo branco para melhorar a leitura do QR Code */
+/* Controla as dimensões do QR Code */
 #qrcode img,
 #qrcode canvas {
-    padding: 10px;
+    display: block;
+
+    width: 132px !important;
+    height: 132px !important;
+
+    max-width: 100%;
+    object-fit: contain;
+
+    padding: 7px;
 
     background-color: #ffffff;
 
-    border-radius: 8px;
+    border-radius: 7px;
 }
 
 /* Texto complementar do QR Code */
@@ -594,9 +580,8 @@ section>p {
     display: block;
 
     color: #8b9b87;
-    font-size: 13px;
+    font-size: 12px;
 }
-
 
 /* ========================================
    15. RODAPÉ
@@ -607,16 +592,15 @@ section>p {
 footer {
     text-align: center;
 
-    padding: 25px;
+    padding: 18px;
 
     background-color: #202b23;
 
     border-top: 1px solid #3f5540;
 
     color: #8b9b87;
-    font-size: 14px;
+    font-size: 12px;
 }
-
 
 /* ========================================
    16. ACESSIBILIDADE
@@ -628,9 +612,8 @@ footer {
 a:focus-visible,
 button:focus-visible {
     outline: 2px solid #a5c98c;
-    outline-offset: 4px;
+    outline-offset: 3px;
 }
-
 
 /* ========================================
    17. RESPONSIVIDADE
@@ -643,30 +626,30 @@ button:focus-visible {
     /* Ajusta o cabeçalho para telas menores */
     header {
         flex-direction: column;
-        gap: 8px;
+        gap: 6px;
 
         text-align: center;
-        padding: 20px;
+        padding: 15px;
     }
 
     header p {
-        font-size: 18px;
+        font-size: 16px;
     }
 
     header span {
-        font-size: 11px;
+        font-size: 10px;
     }
 
     /* Reduz a largura do conteúdo principal */
     main {
         width: 92%;
-        margin: 25px auto;
+        margin: 18px auto;
     }
 
     /* Ajusta os espaçamentos das seções */
     section {
-        padding: 22px;
-        margin-bottom: 25px;
+        padding: 20px;
+        margin-bottom: 16px;
     }
 
     /* Organiza a apresentação em coluna */
@@ -674,71 +657,119 @@ button:focus-visible {
         flex-direction: column;
         text-align: center;
 
-        padding: 30px 22px;
+        gap: 16px;
+        padding: 23px 18px;
     }
 
     /* Redimensiona a foto de perfil */
     .foto img {
-        width: 150px;
-        height: 150px;
+        width: 125px;
+        height: 125px;
     }
 
     /* Redimensiona os títulos da apresentação */
     .conteudo h1 {
-        font-size: 29px;
+        font-size: 26px;
     }
 
     .conteudo h2 {
-        font-size: 18px;
+        font-size: 16px;
+    }
+
+    .descricao {
+        font-size: 14px;
     }
 
     /* Ajusta os títulos das seções */
     section>h2 {
-        font-size: 22px;
+        font-size: 20px;
+        margin-bottom: 12px;
     }
 
-    /* Centraliza as tecnologias */
+    section>p {
+        font-size: 13px;
+    }
+
+    /* Ajusta as tecnologias em telas menores */
     .lista-tecnologias {
-        justify-content: center;
+        justify-content: flex-start;
+        gap: 7px;
     }
 
-    .lista-tecnologias a,
-    .lista-tecnologias span {
-        padding: 10px 16px;
-        font-size: 15px;
+    .lista-tecnologias>a,
+    .lista-tecnologias>span {
+        padding: 8px 11px;
+        font-size: 13px;
+    }
+
+    .lista-tecnologias i {
+        font-size: 19px;
     }
 
     /* Ajusta os cartões de projetos */
     .projeto {
-        padding: 20px;
+        padding: 15px;
+        margin-top: 12px;
+    }
+
+    .projeto h3 {
+        font-size: 17px;
+    }
+
+    .projeto p {
+        font-size: 13px;
     }
 
     /* Organiza os filtros em telas menores */
     .filtros-projetos {
         justify-content: flex-start;
+        gap: 7px;
+    }
+
+    .filtro-btn {
+        padding: 7px 11px;
+        font-size: 12px;
     }
 
     /* Organiza os botões em coluna */
     .links {
-        flex-direction: column;
-        align-items: stretch;
+        gap: 8px;
     }
 
     .links a {
-        text-align: center;
+        padding: 9px 12px;
+        font-size: 12px;
     }
 
     /* Melhora a leitura do texto sobre mim */
     .sobre p {
         text-align: left;
+        line-height: 1.7;
     }
 
     /* Ajusta o espaço do QR Code */
     .qr-container {
-        padding: 20px;
+        padding: 15px;
+        margin-top: 16px;
+    }
+
+    #qrcode img,
+    #qrcode canvas {
+        width: 120px !important;
+        height: 120px !important;
+    }
+
+    /* Reduz o espaçamento do currículo */
+    .curriculo {
+        margin-top: 18px;
+    }
+
+    /* Compacta o rodapé */
+    footer {
+        padding: 15px;
+        font-size: 11px;
     }
 }
-
 
 /* ========================================
    18. PREFERÊNCIAS DE MOVIMENTO

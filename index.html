@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 
 <head>
+    <title>Portfólio</title>
 
     <!-- Biblioteca de ícones oficiais de linguagens e tecnologias -->
 
@@ -41,7 +42,7 @@
 
         <p>CRISTINA.ROCHA</p>
 
-        <span>PORTFÓLIO PESSOAL</span>
+        <span>PORTFÓLIO</span>
 
     </header>
 
@@ -117,13 +118,24 @@
              para projetos relacionados.
         ========================================= -->
 
+
+        <!-- ========================================
+     07. TECNOLOGIAS E FERRAMENTAS
+     Apresenta linguagens, tecnologias e
+     ferramentas estudadas e utilizadas.
+======================================== -->
+
         <section class="tecnologias">
 
-            <h2>O que estou aprendendo</h2>
+            <h2>Tecnologias e ferramentas</h2>
 
             <p>
                 Clique em uma tecnologia para conhecer um projeto relacionado.
             </p>
+
+            <!-- 07.1. LINGUAGENS E DESENVOLVIMENTO WEB -->
+
+            <h3>Linguagens e desenvolvimento web</h3>
 
             <div class="lista-tecnologias">
 
@@ -147,6 +159,44 @@
                     <span>JavaScript</span>
                 </a>
 
+                <a href="#projeto-meu-app" title="TypeScript">
+                    <i class="devicon-typescript-plain colored"></i>
+                    <span>TypeScript</span>
+                </a>
+
+            </div>
+
+            <!-- 07.2. DESENVOLVIMENTO MOBILE -->
+
+            <h3>Desenvolvimento mobile</h3>
+
+            <div class="lista-tecnologias">
+
+                <a href="#projeto-meu-app" title="React Native">
+                    <i class="devicon-react-original colored"></i>
+                    <span>React Native</span>
+                </a>
+
+                <a href="#projeto-meu-app" title="Expo">
+                    <span>Expo</span>
+                </a>
+
+                <a href="#projeto-meu-app" title="Expo Router">
+                    <span>Expo Router</span>
+                </a>
+
+                <a href="#projeto-meu-app" title="AsyncStorage">
+                    <span>AsyncStorage</span>
+                </a>
+
+            </div>
+
+            <!-- 07.3. DADOS E BANCO DE DADOS -->
+
+            <h3>Dados e banco de dados</h3>
+
+            <div class="lista-tecnologias">
+
                 <a href="#projeto-relatorios-de-vendas" title="Pandas">
                     <i class="devicon-pandas-plain colored"></i>
                     <span>Pandas</span>
@@ -156,6 +206,14 @@
                     <i class="devicon-mysql-plain colored"></i>
                     <span>SQL</span>
                 </span>
+
+            </div>
+
+            <!-- 07.4. FERRAMENTAS DE DESENVOLVIMENTO -->
+
+            <h3>Ferramentas de desenvolvimento</h3>
+
+            <div class="lista-tecnologias">
 
                 <a href="https://github.com/crisrocha24" target="_blank" rel="noopener noreferrer" title="Git e GitHub">
 
@@ -167,6 +225,7 @@
             </div>
 
         </section>
+
 
         <!-- ========================================
              08. PROJETOS
@@ -185,7 +244,7 @@
 
             <!-- ========================================
                  08.1. FILTROS DE PROJETOS
-                 Os botões serão controlados pelo JavaScript.
+                 Os botões que serão controlados pelo JavaScript.
             ========================================= -->
 
             <div class="filtros-projetos" aria-label="Filtrar projetos">
@@ -395,8 +454,48 @@
 
             </article>
 
+
+
+            <!-- ===========================================
+            08.7. PROJETO ACADÊMICO: MEU APP
+             Aplicação mobile desenvolvida na faculdade.
+            ============================================ -->
+
+            <article class="projeto" id="projeto-meu-app" data-category="academico">
+
+                <span class="categoria">
+                    React Native • TypeScript • Expo • Expo Router • AsyncStorage
+                </span>
+
+                <div>
+                    <span class="categoria">
+                        PROJETO ACADÊMICO • DESENVOLVIMENTO MOBILE
+                    </span>
+
+                </div>
+
+
+                <h3>Meu App | Gerenciador de Tarefas</h3>
+
+                <p>
+                    Aplicação mobile desenvolvida individualmente durante
+                    o 3º semestre de Ciência da Computação, na disciplina
+                    Programação para Dispositivos Móveis.
+                    O aplicativo permite cadastrar tarefas, acompanhar
+                    atividades concluídas e pendentes e organizar a rotina,
+                    com armazenamento local dos dados.
+                </p>
+
+                <div class="links">
+                    <a href="https://github.com/crisrocha24/meu-app" target="_blank" rel="noopener noreferrer">
+                        Ver código no GitHub
+                    </a>
+                </div>
+
+            </article>
+
             <!-- ========================================
-                 08.7. CONTRIBUIÇÃO: HEMA
+                 08.8. CONTRIBUIÇÃO: HEMA
                  Participação em projeto Open Source.
             ========================================= -->
 
@@ -406,22 +505,23 @@
                     OPEN SOURCE • DOCUMENTAÇÃO
                 </span>
 
-                <span class="status-projeto status-revisao">
-                    Aguardando revisão
+                <span class="status-projeto status-aprovado">
+                    Contribuição mesclada
                 </span>
 
                 <h3>HEMA | Community Blood Donor Network</h3>
 
                 <p>
                     Contribuições para a documentação do projeto,
-                    incluindo melhorias nas instruções e referências
-                    de utilização para desenvolvedores.
+                    com melhorias nas instruções de utilização e
+                    documentação dos scripts npm disponíveis para
+                    desenvolvedores.
                 </p>
 
                 <div class="links">
 
-                    <a href="https://github.com/TheVicky1/Hema" target="_blank" rel="noopener noreferrer">
-                        Ver repositório
+                    <a href="https://github.com/TheVicky1/Hema/pull/87" target="_blank" rel="noopener noreferrer">
+                        Ver Pull Request #87
                     </a>
 
                 </div>
@@ -429,8 +529,8 @@
             </article>
 
             <!-- ========================================
-                 08.8. CONTRIBUIÇÃO: OPENTRAVELER
-                 Pull Request de documentação enviado.
+                 08.9. CONTRIBUIÇÃO: OPENTRAVELER
+                 Pull Request de documentação mesclado.
             ========================================= -->
 
             <article class="projeto" id="projeto-opentraveler" data-category="open-source">
@@ -439,8 +539,8 @@
                     OPEN SOURCE • DOCUMENTAÇÃO • GITHUB
                 </span>
 
-                <span class="status-projeto status-revisao">
-                    Pull Request em análise
+                <span class="status-projeto status-aprovado">
+                    Contribuição mesclada
                 </span>
 
                 <h3>OpenTraveler</h3>
